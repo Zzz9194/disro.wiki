@@ -1,9 +1,9 @@
-# Wiki Page
+# Wiki Home Page
 
 ## Contents
 
-- [Generating a UUID](https://github.com/Zzz9194/disro/wiki/_new#generating-a-uuid)
-- [Creating & Inviting a Discord Bot](https://github.com/Zzz9194/disro/wiki/_new#creating--inviting-a-discord-bot)
+- [Generating a UUID](https://github.com/Zzz9194/disro/wiki#generating-a-uuid)
+- [Creating & Inviting a Discord Bot](https://github.com/Zzz9194/disro/wiki#creating--inviting-a-discord-bot)
 
 ***
 
